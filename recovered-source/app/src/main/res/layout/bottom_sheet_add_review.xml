@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_rating_card" android:paddingBottom="32.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl" android:paddingHorizontal="24.0dp">
+        <View android:layout_gravity="center" android:background="#33ffffff" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="20.0dp" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+            <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="كتابة مراجعة" android:fontFamily="@font/jazera" android:layout_alignParentStart="true" />
+            <LinearLayout android:background="@drawable/bg_tmdb_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingHorizontal="12.0dp" android:paddingVertical="4.0dp">
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ffc107" android:id="@id/tv_rating_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5" android:fontFamily="@font/jazera" />
+            </LinearLayout>
+        </RelativeLayout>
+        <TextView android:textSize="13.0sp" android:textColor="#8e8e93" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="كم تقييمك للعمل؟" android:fontFamily="@font/jannat" />
+        <SeekBar android:id="@id/seek_rating" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:max="10" android:progress="5" android:splitTrack="false" android:progressTint="#ffc107" android:thumbTint="#ffc107" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_comment_input" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+            <EditText android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:textColorHint="#48484a" android:id="@id/et_review_title" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="52.0dp" android:hint="عنوان المراجعة (اختياري)" android:maxLength="100" android:inputType="textCapSentences" android:fontFamily="@font/jazera" android:paddingHorizontal="16.0dp" />
+            <View android:background="#1affffff" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="16.0dp" />
+            <EditText android:textSize="14.0sp" android:textColor="#e5e5ea" android:textColorHint="#48484a" android:gravity="start|top" android:id="@id/et_review_body" android:background="@android:color/transparent" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="140.0dp" android:hint="شاركنا رأيك بالتفصيل هنا (10 أحرف على الأقل)..." android:inputType="textMultiLine" android:fontFamily="@font/jannat" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="#ff453a" android:id="@id/tv_error_message" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:fontFamily="@font/jannat" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:paddingHorizontal="4.0dp">
+            <TextView android:textSize="13.0sp" android:textColor="#aeaeb2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تنبيه: تحتوي المراجعة على حرق؟" android:layout_centerVertical="true" android:fontFamily="@font/jannat" android:layout_alignParentStart="true" />
+            <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_spoiler" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <com.google.android.material.button.MaterialButton android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/btn_submit" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="24.0dp" android:text="نشر المراجعة" android:fontFamily="@font/jazera" app:backgroundTint="#ffc107" app:cornerRadius="16.0dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl" android:paddingVertical="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/commentUserImage" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/profileimg" android:layout_alignParentStart="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="4.0dp" android:layout_toStartOf="@id/likeContainer" android:layout_toEndOf="@id/commentUserImage">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#aaaaaa" android:id="@id/commentUsername" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="User" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="13.0sp" android:textColor="#e0e0e0" android:id="@id/commentText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reply text..." android:fontFamily="@font/jannat" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <TextView android:textSize="10.0sp" android:textColor="#777" android:id="@id/commentTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1h" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#999" android:id="@id/commentReply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="رد" android:fontFamily="@font/jazera" android:layout_marginStart="16.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/likeContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/commentLike" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/heart_outline" app:tint="#777" />
+        <TextView android:textSize="10.0sp" android:textColor="#777" android:id="@id/commentLikeCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:fontFamily="@font/jazera" />
+        <ImageView android:id="@id/commentOptions" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/morevert" app:tint="#555" />
+    </LinearLayout>
+</RelativeLayout>

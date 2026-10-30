@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/mobile_navigation" app:startDestination="@id/foru"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/title_home" android:name="com.stardima.ui.home.HomeFragment" android:id="@id/foru" />
+    <fragment android:label="@string/title_dashboard" android:name="com.stardima.ui.dashboard.SearchFragment" android:id="@id/discover" />
+    <fragment android:label="library" android:name="com.stardima.ui.more.library.LibraryFragment" android:id="@id/reviews" />
+    <fragment android:label="@string/title_downlaod" android:name="com.stardima.ui.more.DownloadFragment" android:id="@id/downlaods" />
+    <fragment android:label="@string/title_notifications" android:name="com.stardima.ui.more.MoreFragment" android:id="@id/profi" />
+</navigation>

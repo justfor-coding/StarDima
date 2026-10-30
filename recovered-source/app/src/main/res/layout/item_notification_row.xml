@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/view_unread_dot" android:background="@drawable/bg_circle_dark" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginEnd="8.0dp" app:layout_constraintBottom_toBottomOf="@id/avatar_container" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/avatar_container" />
+    <RelativeLayout android:id="@id/avatar_container" android:layout_width="48.0dp" android:layout_height="48.0dp" app:layout_constraintStart_toEndOf="@id/view_unread_dot" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/img_actor_avatar" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/logo" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+        <FrameLayout android:background="@drawable/bg_circle_dark" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true">
+            <ImageView android:layout_gravity="center" android:id="@id/img_type_icon" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/comment" app:tint="@color/white" />
+        </FrameLayout>
+    </RelativeLayout>
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/img_video_cover" android:background="#222222" android:layout_width="48.0dp" android:layout_height="64.0dp" android:scaleType="centerCrop" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:shapeAppearanceOverlay="@style/RoundedImageShape" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginHorizontal="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/img_video_cover" app:layout_constraintStart_toEndOf="@id/avatar_container" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="14.0sp" android:textColor="#e0e0e0" android:ellipsize="end" android:id="@id/txt_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="3" android:lineSpacingExtra="2.0dp" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="12.0sp" android:textColor="#808080" android:id="@id/txt_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:fontFamily="@font/jazera" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

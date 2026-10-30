@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:foreground="@drawable/click_animation_round" app:cardBackgroundColor="@color/gradient_teal" app:cardCornerRadius="8.0dp" app:cardElevation="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/itemImageView" android:layout_width="match_parent" android:layout_height="220.0dp" android:src="@drawable/profileimg" android:scaleType="centerCrop" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/itemTitleView" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Video Title" android:maxLines="2" android:fontFamily="@font/jazera" android:textAlignment="center" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

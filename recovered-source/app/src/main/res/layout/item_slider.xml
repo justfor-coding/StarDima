@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="@color/bg_dark" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/image_thumbnail" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        <ImageView android:layout_gravity="bottom" android:id="@id/image_gradient_overlay" android:layout_width="match_parent" android:layout_height="280.0dp" android:src="@drawable/gradient_bottom_overlay" android:scaleType="fitXY" />
+        <LinearLayout android:gravity="right" android:layout_gravity="bottom" android:orientation="vertical" android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="rtl" android:paddingStart="24.0dp" android:paddingEnd="24.0dp">
+            <TextView android:textSize="23.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="right" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp" android:text="True Beauty الجمال الحقيق" android:maxLines="2" android:fontFamily="@font/jazera" android:textDirection="rtl" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/text_tag" android:background="@drawable/rounded_tag_background" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="عودة قوية" android:fontFamily="@font/jannat" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+        </LinearLayout>
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>

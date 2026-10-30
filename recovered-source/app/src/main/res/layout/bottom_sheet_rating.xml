@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_rating_card" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="تقييم المحتوى" android:fontFamily="@font/jazera" android:textAlignment="center" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textColor="#e2e8f0" android:id="@id/lbl_story" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="القصة" android:layout_alignParentRight="true" android:fontFamily="@font/jannat" />
+        <TextView android:textStyle="bold" android:textColor="#ffc107" android:id="@id/val_story" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5/10" android:layout_alignParentLeft="true" android:fontFamily="@font/jannat" />
+    </RelativeLayout>
+    <com.google.android.material.slider.Slider android:value="5" android:id="@id/seek_story" android:layout_width="match_parent" android:layout_height="wrap_content" android:stepSize="1.0" android:valueFrom="0" android:valueTo="10" app:thumbColor="#ffc107" app:trackColorActive="#ffc107" app:trackColorInactive="#334155" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+        <TextView android:textColor="#e2e8f0" android:id="@id/lbl_chars" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الشخصيات" android:layout_alignParentRight="true" android:fontFamily="@font/jannat" />
+        <TextView android:textStyle="bold" android:textColor="#ffc107" android:id="@id/val_chars" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5/10" android:layout_alignParentLeft="true" android:fontFamily="@font/jannat" />
+    </RelativeLayout>
+    <com.google.android.material.slider.Slider android:value="5" android:id="@id/seek_chars" android:layout_width="match_parent" android:layout_height="wrap_content" android:stepSize="1.0" android:valueFrom="0" android:valueTo="10" app:thumbColor="#ffc107" app:trackColorActive="#ffc107" app:trackColorInactive="#334155" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+        <TextView android:textColor="#e2e8f0" android:id="@id/lbl_art" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الرسم والتحريك" android:layout_alignParentRight="true" android:fontFamily="@font/jannat" />
+        <TextView android:textStyle="bold" android:textColor="#ffc107" android:id="@id/val_art" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5/10" android:layout_alignParentLeft="true" android:fontFamily="@font/jannat" />
+    </RelativeLayout>
+    <com.google.android.material.slider.Slider android:value="5" android:id="@id/seek_art" android:layout_width="match_parent" android:layout_height="wrap_content" android:stepSize="1.0" android:valueFrom="0" android:valueTo="10" app:thumbColor="#ffc107" app:trackColorActive="#ffc107" app:trackColorInactive="#334155" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+        <TextView android:textColor="#e2e8f0" android:id="@id/lbl_sound" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الموسيقى والإنتاج" android:layout_alignParentRight="true" android:fontFamily="@font/jannat" />
+        <TextView android:textStyle="bold" android:textColor="#ffc107" android:id="@id/val_sound" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5/10" android:layout_alignParentLeft="true" android:fontFamily="@font/jannat" />
+    </RelativeLayout>
+    <com.google.android.material.slider.Slider android:value="5" android:id="@id/seek_sound" android:layout_width="match_parent" android:layout_height="wrap_content" android:stepSize="1.0" android:valueFrom="0" android:valueTo="10" app:thumbColor="#ffc107" app:trackColorActive="#ffc107" app:trackColorInactive="#334155" />
+    <com.google.android.material.button.MaterialButton android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/btn_submit_rating" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="30.0dp" android:text="إرسال التقييم" android:fontFamily="@font/jazera" app:backgroundTint="#ffc107" app:cornerRadius="16.0dp" />
+    <View android:layout_width="match_parent" android:layout_height="20.0dp" />
+</LinearLayout>

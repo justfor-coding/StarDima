@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl" android:paddingHorizontal="16.0dp" android:paddingVertical="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/commentUserImage" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/profileimg" android:layout_alignParentStart="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/mainContentBlock" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="8.0dp" android:layout_toStartOf="@id/likeContainer" android:layout_toEndOf="@id/commentUserImage">
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#cccccc" android:id="@id/commentUsername" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Username" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/commentText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Comment body..." android:lineSpacingExtra="2.0dp" android:fontFamily="@font/jannat" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+            <TextView android:textSize="12.0sp" android:textColor="#888888" android:id="@id/commentTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2h" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#aaaaaa" android:id="@id/commentReply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="رد" android:fontFamily="@font/jazera" android:layout_marginStart="20.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/likeContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/commentLike" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/heart_outline" app:tint="#888888" />
+        <TextView android:textSize="11.0sp" android:textColor="#888888" android:id="@id/commentLikeCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+        <ImageView android:id="@id/commentOptions" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/morevert" app:tint="#666" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/toggleReplies" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_below="@id/mainContentBlock" android:layout_alignStart="@id/mainContentBlock">
+        <View android:background="#666" android:layout_width="24.0dp" android:layout_height="1.0dp" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#999" android:id="@id/toggleRepliesText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="عرض الردود" android:fontFamily="@font/jazera" android:layout_marginStart="6.0dp" />
+        <ProgressBar android:id="@id/replyLoading" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginStart="8.0dp" android:indeterminateTint="@color/brand_red" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/repliesRecycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_below="@id/toggleReplies" android:layout_alignStart="@id/mainContentBlock" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/main" android:background="@color/brand_red" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="#f3c602" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/logo" android:layout_width="180.0dp" android:layout_height="wrap_content" android:src="@drawable/logo" android:adjustViewBounds="true" android:layout_centerInParent="true" android:contentDescription="@string/app_name" />
+    </RelativeLayout>
+</FrameLayout>

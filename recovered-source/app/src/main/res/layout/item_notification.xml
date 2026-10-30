@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/ripple_effect" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/img_actor_avatar" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/logo" android:layout_centerVertical="true" app:civ_border_color="@color/bg_card" app:civ_border_width="1.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/img_video_cover" android:layout_toEndOf="@id/img_actor_avatar" android:paddingHorizontal="12.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/txt_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="12.0sp" android:textColor="#80ffffff" android:id="@id/txt_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:fontFamily="@font/jazera" />
+    </LinearLayout>
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/img_video_cover" android:layout_width="45.0dp" android:layout_height="60.0dp" android:src="@drawable/bg_glass" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:shapeAppearanceOverlay="@style/RoundedImageView" />
+    <View android:id="@id/view_unread_dot" android:background="@drawable/circle_red_dot" android:visibility="gone" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_centerVertical="true" android:layout_marginEnd="55.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

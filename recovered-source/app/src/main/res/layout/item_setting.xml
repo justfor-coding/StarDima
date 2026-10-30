@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" app:cardBackgroundColor="#1a1a1a" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/setting_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" app:tint="@color/brand_red" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/setting_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="12.0sp" android:textColor="#a0a0a0" android:id="@id/setting_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jannat" />
+        </LinearLayout>
+        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/back" android:rotation="180.0" app:tint="@android:color/white" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

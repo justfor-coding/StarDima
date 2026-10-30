@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/main" android:background="#000000" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/main_scroll_view" android:paddingBottom="20.0dp" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="40.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/top_bar" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:paddingHorizontal="16.0dp">
+                <LinearLayout android:gravity="center" android:id="@id/exitbtn" android:background="@drawable/bg_circle_dark" android:layout_width="44.0dp" android:layout_height="44.0dp" android:layout_centerVertical="true" android:layout_alignParentStart="true">
+                    <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_arrow_left" android:rotation="180.0" app:tint="@color/white" />
+                </LinearLayout>
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#e0e0e0" android:gravity="center" android:id="@id/series_title_header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="عنوان المسلسل" android:layout_centerInParent="true" android:fontFamily="@font/jazera" android:layout_toStartOf="@id/server_loading_progress" android:layout_toEndOf="@id/exitbtn" android:layout_marginHorizontal="12.0dp" />
+                <ProgressBar android:id="@id/server_loading_progress" android:visibility="gone" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:indeterminateTint="@color/brand_red" />
+            </RelativeLayout>
+            <com.google.android.material.card.MaterialCardView android:id="@id/episode_control_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="16.0dp" app:cardBackgroundColor="#80262626" app:cardCornerRadius="20.0dp" app:cardElevation="0.0dp" app:strokeColor="#2a2a2a" app:strokeWidth="1.0dp">
+                <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/epetitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:fontFamily="@font/jannat" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/mainprorgress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ProgressBar android:id="@id/episode_progress_bar" android:layout_width="match_parent" android:layout_height="6.0dp" android:max="100" android:progress="45" android:progressDrawable="@drawable/progress_drawable_red" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/brand_red" android:id="@id/tv_current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jazera" />
+                            <TextView android:textColor="#666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" / " android:layout_marginHorizontal="4.0dp" />
+                            <TextView android:textSize="12.0sp" android:textColor="#888888" android:id="@id/tv_total_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jazera" />
+                            <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                            <TextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/tv_watched_status" android:background="@drawable/bg_rounded_red_small" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مكتمل" android:fontFamily="@font/jazera" android:paddingHorizontal="8.0dp" android:paddingVertical="2.0dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:id="@id/townextbacktbs" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                        <include layout="@layout/layout_nav_buttons_placeholder" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:orientation="horizontal" android:id="@id/mybtnss" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:baselineAligned="false" android:weightSum="2.0" android:layout_marginHorizontal="16.0dp">
+                <com.google.android.material.card.MaterialCardView android:id="@id/btn_download_season" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="6.0dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="14.0dp" app:cardElevation="4.0dp">
+                    <include layout="@layout/layout_btn_download_content" />
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/btn_open_room" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="6.0dp" app:cardBackgroundColor="#e0e0e0" app:cardCornerRadius="14.0dp" app:cardElevation="0.0dp">
+                    <include layout="@layout/layout_btn_party_content" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_gravity="start" android:id="@id/lbl_servers" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="السيرفرات المتاحة" android:fontFamily="@font/jazera" android:layout_marginStart="20.0dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/serversRecyclerView" android:paddingBottom="24.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:nestedScrollingEnabled="false" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/error_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <include layout="@layout/layout_error_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_gravity="center" android:layout_width="320.0dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/white" app:cardCornerRadius="24.0dp" app:cardElevation="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:background="@drawable/bg_circle_ios" android:padding="16.0dp" android:layout_width="72.0dp" android:layout_height="72.0dp" android:layout_marginBottom="16.0dp" android:src="@drawable/notificat" app:tint="@color/brand_red" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="دعوة مشاهدة جماعية" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="14.0sp" android:textColor="#99000000" android:gravity="center" android:id="@id/dialog_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="24.0dp" android:text="جاري تحميل الدعوة..." android:lineSpacingMultiplier="1.2" android:fontFamily="@font/jazera" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/btn_join_party" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="50.0dp" android:foreground="?selectableItemBackground" app:cardBackgroundColor="@color/black" app:cardCornerRadius="14.0dp" app:cardElevation="0.0dp">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_play" android:layout_marginEnd="8.0dp" app:tint="@color/white" />
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="انضمام الآن" android:fontFamily="@font/jazera" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#80000000" android:gravity="center" android:id="@id/btn_dismiss" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="8.0dp" android:text="ليس الآن" android:fontFamily="@font/jazera" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

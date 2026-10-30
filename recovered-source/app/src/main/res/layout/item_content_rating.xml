@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/indicator_bar" android:background="@drawable/bg_rating_indicator_green" android:layout_width="8.0dp" android:layout_height="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="13.0sp" android:textColor="#e0e0e0" android:gravity="start|center" android:id="@id/rating_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="عنف ودموية لا يوجد (157)" android:fontFamily="@font/jannat" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/indicator_bar" app:layout_constraintStart_toEndOf="@id/icon_expand" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/icon_expand" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_add" android:contentDescription="expand" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="#6b7280" />
+</androidx.constraintlayout.widget.ConstraintLayout>

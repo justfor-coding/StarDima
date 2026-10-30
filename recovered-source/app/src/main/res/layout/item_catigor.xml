@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="10.0sp" android:textColor="@android:color/white" android:id="@id/tag_text" android:background="@drawable/bg_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="أكشن" android:fontFamily="@font/jannat" android:layout_marginEnd="3.0dp" android:backgroundTint="@color/netflix_card" android:paddingHorizontal="10.0dp" android:paddingVertical="3.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_dark" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/showoption" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:id="@id/download_options_title" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ماذا تريد أن تفعل؟" android:fontFamily="@font/jazera" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/btn_download_episode" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layoutDirection="rtl" app:cardBackgroundColor="#1a1a1a" app:cardCornerRadius="11.0dp" app:cardElevation="0.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/server_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/circlevideo" app:tint="@color/brand_red" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/server_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تحميل هذه الحلقة فقط" android:fontFamily="@font/jazera" />
+                </LinearLayout>
+                <ImageView android:id="@id/server_play_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_arrow_left" app:tint="@android:color/white" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/ddddsds" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layoutDirection="rtl" app:cardBackgroundColor="#1a1a1a" app:cardCornerRadius="11.0dp" app:cardElevation="0.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/folder" app:tint="@color/brand_red" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تحميل الموسم كامل" android:fontFamily="@font/jazera" />
+                </LinearLayout>
+                <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_arrow_left" app:tint="@android:color/white" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/quality_selection_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="اختر الجودة" android:fontFamily="@font/jazera" />
+        <com.google.android.material.chip.ChipGroup android:layout_gravity="center" android:id="@id/quality_chip_group" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

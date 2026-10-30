@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="start" android:id="@id/btn_back_payment" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_arrow_left" android:rotation="180.0" app:tint="@color/white" />
+        <ImageView android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/shopping" />
+        <TextView android:textSize="24.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="تأكيد الاشتراك" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="16.0sp" android:textColor="#cccccc" android:id="@id/txt_selected_plan_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="الخطة الذهبية - 50 درهم" android:fontFamily="@font/jannat" android:textAlignment="center" />
+        <View android:background="#333" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginVertical="24.0dp" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="#1a237e" app:cardCornerRadius="8.0dp" app:cardElevation="2.0dp">
+            <TextView android:textSize="13.0sp" android:textColor="@color/white" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="تنويه هام: جي كرتون أصبحت الآن شريكاً رسمياً لـ ستارديما (StarDima). نحن الآن منصة واحدة!" android:fontFamily="@font/jannat" android:textAlignment="center" />
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:textSize="18.0sp" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="12.0dp" android:text="طريقة الدفع" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="14.0sp" android:textColor="#bbbbbb" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="يرجى الضغط على الزر أدناه للانتقال إلى صفحة الدفع. استخدم نفس البريد الإلكتروني الخاص بتسجيل الدخول عند الدفع." android:lineSpacingExtra="6.0dp" android:fontFamily="@font/jannat" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/btn_open_kofi" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="16.0dp" app:cardBackgroundColor="#ff5e5b" app:cardCornerRadius="8.0dp">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ادفع الآن عبر Ko-fi" android:fontFamily="@font/jazera" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:hint="إيميل الدفع" app:boxStrokeColor="@color/brand_red" app:hintTextColor="#999" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/white" android:id="@id/et_transaction_id" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="@font/jannat" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <Space android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <com.google.android.material.button.MaterialButton android:textSize="16.0sp" android:id="@id/btn_confirm_payment" android:layout_width="match_parent" android:layout_height="55.0dp" android:layout_marginTop="20.0dp" android:text="تأكيد وإرسال الطلب" android:fontFamily="@font/jazera" app:backgroundTint="#14b359" app:cornerRadius="8.0dp" />
+    </LinearLayout>
+</ScrollView>

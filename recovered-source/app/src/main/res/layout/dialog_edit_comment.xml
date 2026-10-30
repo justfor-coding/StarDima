@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_glass" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditText android:textSize="16.0sp" android:textColor="@color/black" android:id="@id/input_comment" android:background="@drawable/bg_input_field" android:padding="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="اكتب تعليقك هنا..." android:maxLines="4" android:inputType="textMultiLine" android:fontFamily="@font/jazera" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <Button android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/btn_update" android:background="@drawable/bg_login_button" android:layout_width="0.0dp" android:layout_height="48.0dp" android:layout_marginTop="16.0dp" android:text="تحديث" android:fontFamily="@font/jazera" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/input_comment" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/bg_player_gradient_top" android:layout_width="match_parent" android:layout_height="120.0dp" app:layout_constraintTop_toTopOf="parent" />
+    <View android:background="@drawable/bg_player_gradient_bottom" android:layout_width="match_parent" android:layout_height="180.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/top_right_controls" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="12.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/btn_audio_tracks" android:background="@drawable/bg_circle_glass" android:padding="8.0dp" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_audio_track" android:layout_marginEnd="6.0dp" app:tint="@color/white" />
+        <ImageView android:id="@id/btn_subtitle" android:background="@drawable/bg_circle_glass" android:padding="8.0dp" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/subtitles" android:layout_marginEnd="6.0dp" app:tint="@color/white" />
+        <ImageView android:id="@id/btn_pip" android:background="@drawable/bg_circle_glass" android:padding="9.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_pip_ios" app:tint="@color/white" />
+        <ImageView android:id="@id/btn_airplay" android:background="@drawable/bg_circle_glass" android:padding="9.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_fullscreen" android:layout_marginStart="6.0dp" app:tint="@color/white" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/center_controls" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/exo_rew" android:padding="8.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_backward" app:tint="@color/white" />
+        <ImageView android:id="@id/exo_play_pause" android:background="@drawable/bg_circle_glass" android:padding="16.0dp" android:layout_width="68.0dp" android:layout_height="68.0dp" android:src="@drawable/play" android:layout_marginHorizontal="24.0dp" app:tint="@color/white" />
+        <ImageView android:id="@id/exo_ffwd" android:padding="8.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_forward_10_white" app:tint="@color/white" />
+    </LinearLayout>
+    <TextView android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_speed_indicator" android:background="@drawable/bg_speed_pill" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="2.0x" android:paddingHorizontal="12.0dp" android:paddingVertical="4.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/bottom_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="10.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <androidx.media3.ui.DefaultTimeBar android:id="@id/exo_progress" android:layout_width="match_parent" android:layout_height="28.0dp" app:played_color="@color/white" app:scrubber_color="@color/white" app:scrubber_enabled_size="12.0dp" app:unplayed_color="#4dffffff" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ccffffff" android:id="@id/exo_position" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ccffffff" android:id="@id/exo_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

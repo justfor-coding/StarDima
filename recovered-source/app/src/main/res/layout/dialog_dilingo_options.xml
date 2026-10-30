@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_rating_card" android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center" android:background="#33ffffff" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="12.0dp" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="المتجر" android:fontFamily="@font/jazera" android:textAlignment="center" />
+    <TextView android:textSize="13.0sp" android:textColor="#ffc107" android:id="@id/tv_user_balance" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="رصيدك الحالي: 0 عملة" android:fontFamily="@font/jannat" android:textAlignment="center" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_redeem_options" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:paddingHorizontal="10.0dp" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="3" />
+</LinearLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefreshLayout" android:background="@color/bg_dark" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/slidersection" android:layout_width="match_parent" android:layout_height="480.0dp">
+                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <include layout="@layout/item_slider_shimmer" />
+                </com.facebook.shimmer.ShimmerFrameLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <androidx.viewpager2.widget.ViewPager2 android:id="@id/sliderViewPager" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+                    <com.zhpan.indicator.IndicatorView android:id="@id/indicator_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" android:layout_marginHorizontal="24.0dp" app:vpi_rtl="true" app:vpi_slide_mode="smooth" app:vpi_slider_checked_color="#ffffff" app:vpi_slider_normal_color="#88ffffff" app:vpi_slider_radius="4.0dp" app:vpi_style="round_rect" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/homeContentContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerLayoutrv" android:layout_width="match_parent" android:layout_height="wrap_content" app:shimmer_auto_start="true" app:shimmer_duration="1000">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <include layout="@layout/item_section_placeholder" />
+                        <include layout="@layout/item_section_placeholder" />
+                        <include layout="@layout/item_section_placeholder" />
+                    </LinearLayout>
+                </com.facebook.shimmer.ShimmerFrameLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/continueWatchingSection" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl">
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/continueWatchingRecyclerView" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/homeSectionsRecyclerView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/continueWatchingSection" android:layoutDirection="rtl" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

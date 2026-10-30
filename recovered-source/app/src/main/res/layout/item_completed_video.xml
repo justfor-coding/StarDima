@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp" android:foreground="?selectableItemBackground" android:layoutDirection="rtl" android:elevation="4.0dp" app:cardBackgroundColor="#141414"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/video_poster" android:layout_width="100.0dp" android:layout_height="150.0dp" android:src="@drawable/profileimg" android:scaleType="centerCrop" android:contentDescription="@string/video_poster" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:paddingStart="8.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/video_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="عنوان الفيديو" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="14.0sp" android:textColor="#d3d3d3" android:ellipsize="end" android:id="@id/video_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="وصف قصير للفيديو" android:maxLines="3" android:fontFamily="@font/jannat" />
+            <TextView android:textSize="13.0sp" android:textColor="@android:color/darker_gray" android:id="@id/video_download_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="التحميلات: 0" android:fontFamily="@font/lbc" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

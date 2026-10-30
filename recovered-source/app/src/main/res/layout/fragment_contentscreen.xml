@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/bg_dark" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ProgressBar android:layout_gravity="center" android:id="@id/progress_bar" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:progressTint="@color/white" android:indeterminateTint="@color/white" android:layout_marginVertical="20.0dp" style="?android:progressBarStyleLarge" />
+    <androidx.core.widget.NestedScrollView android:id="@id/content_scroll" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="350.0dp">
+                <ImageView android:id="@id/image_trailer_thumbnail" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/profileimg" android:scaleType="centerCrop" />
+                <View android:background="@drawable/on" android:layout_width="match_parent" android:layout_height="140.0dp" android:layout_alignParentBottom="true" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" android:paddingHorizontal="16.0dp">
+                    <ImageView android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/star" app:tint="@color/netflix_light_gray_text" />
+                    <TextView android:textSize="9.0sp" android:textColor="@color/netflix_light_gray_text" android:id="@id/tawsiatext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="أوصى به 3 من المشاهدين" android:fontFamily="@font/jazera" android:layout_marginHorizontal="4.0dp" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:id="@id/ayamal3ardtxt" android:background="@drawable/bg_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="أيام العرض: الاثنين والثلاثاء" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:fontFamily="@font/jannat" android:elevation="4.0dp" android:backgroundTint="#be09090b" android:layout_marginHorizontal="16.0dp" android:paddingHorizontal="8.0dp" android:paddingVertical="2.0dp" />
+                <ImageView android:id="@id/button_close" android:background="@drawable/bg_glass" android:padding="3.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_margin="16.0dp" android:src="@drawable/ic_close" android:layout_alignParentTop="true" android:layout_alignParentStart="true" android:backgroundTint="#baffffff" />
+                <ImageView android:id="@id/button_alert" android:background="@drawable/bg_glass" android:padding="3.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_margin="16.0dp" android:src="@drawable/ic_error" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" android:backgroundTint="#baffffff" app:tint="@color/bg_dark" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الجمال الحقيقي" android:fontFamily="@font/jazera" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/netflix_light_gray_text" android:id="@id/text_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2022" android:fontFamily="@font/jannat" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/netflix_light_gray_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:layout_marginHorizontal="6.0dp" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/netflix_light_gray_text" android:id="@id/text_seasons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="موسمان" android:fontFamily="@font/jannat" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/netflix_light_gray_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:layout_marginHorizontal="6.0dp" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/netflix_light_gray_text" android:id="@id/text_gener" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="اجنبي" android:fontFamily="@font/jannat" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/netflix_light_gray_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:layout_marginHorizontal="6.0dp" />
+                    <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:id="@id/text_status" android:background="@drawable/bg_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مكتمل" android:fontFamily="@font/jannat" android:backgroundTint="#272728" android:paddingHorizontal="8.0dp" android:paddingVertical="2.0dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/button_play" android:background="@drawable/bg_status" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="45.0dp" android:layout_marginTop="16.0dp" android:backgroundTint="@color/brand_red">
+                    <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_play" android:contentDescription="play" app:tint="@color/white" />
+                    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تابع الان" android:fontFamily="@font/jazera" android:layout_marginStart="8.0dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/button_download" android:background="@drawable/bg_status" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="45.0dp" android:layout_marginTop="8.0dp" android:backgroundTint="#272728">
+                    <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/download" android:contentDescription="download" app:tint="@color/white" />
+                    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="حمل الان" android:fontFamily="@font/jazera" android:layout_marginStart="8.0dp" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/text_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:lineSpacingExtra="4.0dp" android:fontFamily="@font/jannat" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/addtonylistbtn" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_add" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/netflix_light_gray_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="قائمتي" android:fontFamily="@font/jazera" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/votebtn" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:id="@id/votedicon" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/star" app:tint="@color/white" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/netflix_light_gray_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="توصية" android:fontFamily="@font/jazera" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/commentbtn" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/comment" app:tint="@color/white" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/netflix_light_gray_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="التعليقات" android:fontFamily="@font/jazera" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/sharwbtn" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/share" app:tint="@color/white" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/netflix_light_gray_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="مشاركة" android:fontFamily="@font/jazera" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="34.0dp" android:layout_marginBottom="30.0dp" android:layout_marginHorizontal="16.0dp">
+                <FrameLayout android:background="@drawable/tab_layout_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+                    <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:tabGravity="fill" app:tabMode="fixed" style="@style/CustomPillTabLayout" />
+                </FrameLayout>
+                <com.google.android.material.chip.ChipGroup android:id="@id/seasonChipGroup" android:visibility="gone" android:scrollbars="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:singleLine="true" app:singleSelection="true" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/epeandmorerv" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

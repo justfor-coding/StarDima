@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_badge" android:layout_width="70.0dp" android:layout_height="70.0dp" android:src="@drawable/logo" />
+    <TextView android:textSize="10.0sp" android:textColor="#e2e8f0" android:gravity="center" android:id="@id/tv_badge_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Badge" android:fontFamily="@font/jazera" />
+</LinearLayout>

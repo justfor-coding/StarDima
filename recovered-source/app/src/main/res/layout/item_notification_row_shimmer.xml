@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/shimmer_avatar" android:background="@drawable/bg_circle_dark" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_alignParentEnd="true" android:backgroundTint="#33ffffff" />
+    <View android:id="@id/shimmer_cover" android:background="@drawable/bg_rounded_grey_outline" android:layout_width="45.0dp" android:layout_height="60.0dp" android:layout_centerVertical="true" android:layout_alignParentStart="true" android:backgroundTint="#33ffffff" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/shimmer_avatar" android:layout_toEndOf="@id/shimmer_cover" android:layout_marginHorizontal="12.0dp">
+        <View android:background="@drawable/bg_rounded_grey_outline" android:layout_width="match_parent" android:layout_height="12.0dp" android:layout_marginBottom="8.0dp" android:backgroundTint="#33ffffff" />
+        <View android:background="@drawable/bg_rounded_grey_outline" android:layout_width="100.0dp" android:layout_height="10.0dp" android:backgroundTint="#33ffffff" />
+    </LinearLayout>
+</RelativeLayout>

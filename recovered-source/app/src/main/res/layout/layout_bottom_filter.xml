@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@drawable/dialog_background" android:padding="16.0dp" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="تصفية النتائج" android:fontFamily="@font/jannat" />
+        <TextView android:text="اللغة" style="@style/FilterSectionTitle" />
+        <com.google.android.material.chip.ChipGroup android:id="@id/filter_language_chips" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@id/chip_lang_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الكل" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_lang_sub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مترجم" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_lang_dub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مدبلج" style="@style/FilterChip" />
+        </com.google.android.material.chip.ChipGroup>
+        <TextView android:layout_marginTop="16.0dp" android:text="نوع الكرتون" style="@style/FilterSectionTitle" />
+        <com.google.android.material.chip.ChipGroup android:id="@id/filter_media_chips" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@id/chip_media_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الكل" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_media_series" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مسلسلات" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_media_movies" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="أفلام" style="@style/FilterChip" />
+        </com.google.android.material.chip.ChipGroup>
+        <TextView android:layout_marginTop="16.0dp" android:text="الحالة" style="@style/FilterSectionTitle" />
+        <com.google.android.material.chip.ChipGroup android:id="@id/filter_status_chips" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@id/chip_status_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الكل" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_status_complete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مكتمل" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_status_incomplete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="غير مكتمل" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_status_continu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مستمر" style="@style/FilterChip" />
+            <com.google.android.material.chip.Chip android:id="@id/chip_status_coming_soon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="قادم" style="@style/FilterChip" />
+        </com.google.android.material.chip.ChipGroup>
+        <TextView android:layout_marginTop="16.0dp" android:text="التصنيفات" style="@style/FilterSectionTitle" />
+        <com.google.android.material.chip.ChipGroup android:id="@id/filter_categories_chips" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="false" />
+        <TextView android:layout_marginTop="16.0dp" android:text="السنة" style="@style/FilterSectionTitle" />
+        <com.google.android.material.chip.ChipGroup android:id="@id/filter_year_chips" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp">
+            <com.google.android.material.button.MaterialButton android:textColor="#c1c1c1" android:id="@id/cancel_button" android:padding="14.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="الغاء" android:layout_weight="1.0" android:fontFamily="@font/jazera" android:layout_marginEnd="8.0dp" app:cornerRadius="2.0dp" app:strokeColor="@color/brand_red" app:strokeWidth="1.0dp" style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+            <com.google.android.material.button.MaterialButton android:textSize="16.0sp" android:textColor="@android:color/white" android:id="@id/apply_filters_button" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="فلتر" android:layout_weight="1.0" android:fontFamily="@font/jazera" android:layout_marginStart="8.0dp" app:backgroundTint="@color/brand_red" app:cornerRadius="2.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

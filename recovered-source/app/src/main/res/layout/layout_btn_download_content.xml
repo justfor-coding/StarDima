@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" android:paddingVertical="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/downlaodfill" app:tint="@color/black" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp">
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تحميل الموسم" android:maxLines="1" android:fontFamily="@font/jazera" />
+        <TextView android:textSize="10.0sp" android:textColor="#80000000" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="للمشاهدة لاحقاً" android:maxLines="1" android:fontFamily="@font/jazera" />
+    </LinearLayout>
+</LinearLayout>

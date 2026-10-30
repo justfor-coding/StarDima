@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="200.0dp" app:cardBackgroundColor="@color/shimmer_background" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp" app:cardPreventCornerOverlap="true">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@id/img_card" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+            <ImageView android:layout_gravity="center" android:id="@id/imagePlayIcon" android:visibility="gone" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_play" android:alpha="0.9" app:tint="@color/white" />
+            <ImageView android:layout_gravity="bottom" android:id="@id/image_gradient_overlay" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/gradient_bottom_overlay" android:scaleType="fitXY" />
+            <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="vertical" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="rtl" android:paddingStart="5.0dp" android:paddingEnd="5.0dp">
+                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/textTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="الحلقة 1: بداية غير متوقعة" android:maxLines="2" android:fontFamily="@font/jazera" />
+                <TextView android:textSize="8.0sp" android:textColor="@color/netflix_light_gray_text" android:gravity="center" android:id="@id/epetitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="الموسم 1 - الحلقة 1" android:fontFamily="@font/jazera" />
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

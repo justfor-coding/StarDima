@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" app:cardBackgroundColor="#161618" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" app:strokeColor="#1affffff" app:strokeWidth="1.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl">
+        <FrameLayout android:id="@id/icon_container" android:background="@drawable/bg_circle_ios" android:layout_width="50.0dp" android:layout_height="50.0dp" android:backgroundTint="#1affd700" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_gravity="center" android:id="@id/img_gift_icon" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/starfill" app:tint="#ffd700" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/btn_exchange" app:layout_constraintStart_toEndOf="@id/icon_container" app:layout_constraintTop_toTopOf="parent">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_option_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="عضوية أسبوع كامل" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="11.0sp" android:textColor="#94a3b8" android:id="@id/tv_option_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="شاهد كل مسلسلاتك المفضلة بلا إعلانات" android:fontFamily="@font/jannat" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/btn_exchange" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="300 عملة" android:fontFamily="@font/jazera" android:backgroundTint="#ffd700" app:cornerRadius="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

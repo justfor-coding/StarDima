@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/dialog_container" android:background="#e6000000" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/adImage" android:layout_width="match_parent" android:layout_height="350.0dp" android:src="@drawable/applogo" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_marginHorizontal="30.0dp" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_action" android:background="@drawable/bg_status" android:layout_width="200.0dp" android:layout_height="50.0dp" android:layout_marginTop="18.0dp" android:layout_weight="1.0" android:backgroundTint="@color/netflix_card">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="اكتشف المزيد " android:fontFamily="@font/jazera" android:stateListAnimator="@null" />
+        </LinearLayout>
+        <ImageView android:id="@id/btn_close" android:background="@drawable/bg_circle_outline" android:padding="12.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="18.0dp" android:src="@drawable/ic_close" app:tint="#ffffff" />
+    </LinearLayout>
+</FrameLayout>

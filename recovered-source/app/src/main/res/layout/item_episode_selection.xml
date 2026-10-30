@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layoutDirection="rtl" app:cardBackgroundColor="#1a1a1a" app:cardCornerRadius="7.0dp" app:cardElevation="2.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/drag_handle" android:focusable="true" android:clickable="true" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/grip" android:layout_marginEnd="12.0dp" app:tint="@color/text_secondary" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/ep_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="11.0sp" android:textColor="#4caf50" android:id="@id/ep_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="جاهز للتحميل" android:fontFamily="@font/jannat" />
+        </LinearLayout>
+        <CheckBox android:id="@id/checkbox_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:buttonTint="@color/brand_red" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

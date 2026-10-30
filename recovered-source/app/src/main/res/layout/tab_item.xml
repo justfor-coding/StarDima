@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/tabContentLayout" android:background="?selectableItemBackgroundBorderless" android:paddingTop="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="2.0dp" android:paddingVertical="5.0dp">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/tabImage" android:padding="3.0dp" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/logo" android:scaleType="fitCenter" android:layout_marginHorizontal="5.0dp" app:contentPadding="5.0dp" app:shapeAppearanceOverlay="@style/RoundedImageShape" app:strokeColor="@color/brand_red" app:strokeWidth="2.0dp" />
+            <LinearLayout android:layout_gravity="center|bottom" android:orientation="horizontal" android:id="@id/bubbleLabel" android:background="@drawable/bg_bubble_ios" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="5.0dp" android:elevation="3.0dp" android:paddingHorizontal="10.0dp" android:paddingVertical="1.0dp">
+                <TextView android:textSize="9.0sp" android:textColor="@color/bg_selected" android:ellipsize="end" android:id="@id/tabTitle" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="اخر الحلقات" android:singleLine="true" android:fontFamily="@font/jazera" />
+            </LinearLayout>
+        </FrameLayout>
+        <View android:id="@id/indicatorView" android:background="@drawable/selected_bar_gradient" android:visibility="invisible" android:layout_width="48.0dp" android:layout_height="3.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

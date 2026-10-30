@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:id="@id/jreggres" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_alignParentTop="true" />
+    <RelativeLayout android:id="@id/header_layout" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_below="@id/jreggres" android:elevation="2.0dp">
+        <ImageView android:id="@id/btn_close" android:background="?selectableItemBackgroundBorderless" android:padding="12.0dp" android:layout_width="48.0dp" android:layout_height="match_parent" android:src="@drawable/ic_close" android:contentDescription="Close" android:layout_alignParentStart="true" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#000000" android:id="@id/txt_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الدعم" android:layout_centerInParent="true" android:fontFamily="@font/jazera" />
+        <ImageView android:id="@id/btn_open_external" android:background="?selectableItemBackgroundBorderless" android:padding="12.0dp" android:layout_width="48.0dp" android:layout_height="match_parent" android:src="@drawable/outline_bring_your_own_ip_24" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ProgressBar android:id="@id/progress_bar" android:visibility="visible" android:layout_width="match_parent" android:layout_height="3.0dp" android:max="100" android:layout_below="@id/header_layout" style="?android:progressBarStyleHorizontal" />
+    <WebView android:id="@id/webview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/progress_bar" />
+    <FrameLayout android:id="@id/popup_container" android:background="#ffffff" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/progress_bar" android:elevation="10.0dp" />
+</RelativeLayout>

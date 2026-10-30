@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_glass" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="end" android:id="@id/btn_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_close" android:tint="@color/white" android:contentDescription="close" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/title_auth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="سجل الدخول أولاً" android:fontFamily="@font/jazera" />
+    <TextView android:textSize="14.0sp" android:textColor="#a2a3a8" android:id="@id/subtitle_auth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="قم بتسجيل الدخول أو إنشاء حساب جديد للمتابعة" android:fontFamily="@font/jazera" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_login" android:background="@drawable/bg_status" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="24.0dp" android:backgroundTint="#272728">
+        <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_logout" android:contentDescription="login" app:tint="@color/white" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تسجيل الدخول" android:fontFamily="@font/jazera" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_register" android:background="@drawable/bg_status" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="12.0dp" android:backgroundTint="#272728">
+        <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_logout" android:contentDescription="register" android:rotation="180.0" app:tint="@color/white" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="إنشاء حساب جديد" android:fontFamily="@font/jazera" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Reconstructed styleable for com.stardima.ui.tools.SpannedGridLayoutManager.
+      Attribute order matters: the decompiled manager reads index 0 = orientation,
+      1 = aspectRatio (string), 2 = spanCount.
+    -->
+    <declare-styleable name="SpannedGridLayoutManager">
+        <attr name="android:orientation" />
+        <attr name="aspectRatio" format="string" />
+        <attr name="spanCount" />
+    </declare-styleable>
+</resources>

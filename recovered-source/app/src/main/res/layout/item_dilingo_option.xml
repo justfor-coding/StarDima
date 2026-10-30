@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="64.0dp" android:layout_marginBottom="14.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/bg_dilingo_option_shadow" android:layout_width="match_parent" android:layout_height="58.0dp" android:layout_marginTop="6.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/option_surface" android:background="@drawable/bg_dilingo_option" android:layout_width="match_parent" android:layout_height="58.0dp" android:paddingHorizontal="16.0dp">
+        <ImageView android:id="@id/icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/walletmoney" android:tint="#2e2e2e" android:layout_marginEnd="12.0dp" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#2e2e2e" android:id="@id/text" android:text="استبدال بالنقاط" android:fontFamily="@font/jazera" />
+    </LinearLayout>
+</FrameLayout>

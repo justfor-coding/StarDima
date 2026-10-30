@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:padding="24.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginBottom="16.0dp" android:src="@drawable/sad" />
+    <TextView android:textSize="16.0sp" android:textColor="#cccccc" android:id="@id/error_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="حدث خطأ في تحميل السيرفرات" android:fontFamily="@font/jazera" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/reload_button" android:background="@drawable/bg_rounded_red_outline" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:paddingHorizontal="24.0dp" android:paddingVertical="12.0dp">
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/refresh" app:tint="@color/white" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="إعادة المحاولة" android:fontFamily="@font/jazera" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

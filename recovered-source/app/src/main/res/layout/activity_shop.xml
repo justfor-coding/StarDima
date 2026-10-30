@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/shop_root" android:background="#09090b" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/loading_overlay" android:background="#b3000000" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="20.0dp">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/bg_circle_glass" android:padding="24.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ProgressBar android:layout_width="45.0dp" android:layout_height="45.0dp" android:indeterminateTint="#ffc107" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/txt_loading_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="جاري معالجة طلب الاستبدال..." android:fontFamily="@font/jazera" />
+        </LinearLayout>
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/content_scroll" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="40.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@id/wallet_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="100.0dp" android:layout_marginBottom="16.0dp" android:layout_marginHorizontal="16.0dp" app:cardBackgroundColor="#1a1a1a" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" app:strokeColor="#1affffff" app:strokeWidth="1.0dp">
+                <RelativeLayout android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="#94a3b8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="رصيدك من العملات" android:fontFamily="@font/jazera" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                            <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/coin" />
+                            <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="#ffc107" android:id="@id/txt_current_coins" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:fontFamily="@font/jazera" android:layout_marginStart="8.0dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:textSize="11.0sp" android:textColor="#ffc107" android:background="@drawable/bg_circle_ios" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="استبدال فوري" android:fontFamily="@font/jannat" android:layout_alignParentEnd="true" android:backgroundTint="#1affc107" android:paddingHorizontal="12.0dp" android:paddingVertical="6.0dp" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:fontFamily="@font/jazera" android:layout_marginHorizontal="20.0dp" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="220.0dp" android:layout_marginHorizontal="12.0dp">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_redeem_options" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/loading_shop_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ProgressBar android:layout_width="40.0dp" android:layout_height="40.0dp" android:indeterminateTint="#ffc107" />
+                    <TextView android:textSize="13.0sp" android:textColor="#94a3b8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="جاري تحميل خيارات المتجر..." android:fontFamily="@font/jazera" />
+                </LinearLayout>
+            </FrameLayout>
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginHorizontal="16.0dp" app:cardBackgroundColor="#121212" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp" app:strokeColor="#0dffffff" app:strokeWidth="1.0dp">
+                <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffc107" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="قوانين استبدال المكافآت:" android:fontFamily="@font/jazera" />
+                    <TextView android:textSize="12.0sp" android:textColor="#94a3b8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="1. يتم خصم قيمة العملات من رصيدك بمجرد النقر وتأكيد عملية الاستبدال.\n2. تفعيل الاشتراك الذهبي يتم آلياً؛ يمكنك مشاهدة كافة العروض بلا إعلانات فوراً.\n3. في حال وجود اشتراك نشط سابقاً، سيتم إضافة الأيام الجديدة إلى نهاية اشتراكك الحالي تلقائياً.\n4. عمليات الاستبدال نهائية وغير قابلة للإرجاع أو الاسترداد كعملات مرة أخرى." android:lineSpacingMultiplier="1.3" android:fontFamily="@font/jannat" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <RelativeLayout android:id="@id/topheader" android:background="#e6000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="10.0dp" android:paddingHorizontal="16.0dp">
+        <ImageView android:id="@id/btn_back" android:background="@drawable/bg_circle_glass" android:padding="10.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/ic_close" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" app:tint="@color/white" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/sticky_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="استبدال العضوية" android:layout_alignTop="@id/btn_back" android:layout_alignBottom="@id/btn_back" android:alpha="0.0" android:fontFamily="@font/jazera" android:layout_marginStart="16.0dp" android:layout_toEndOf="@id/btn_back" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/foryou" android:id="@id/foru" android:title="الرئيسية" />
+    <item android:icon="@drawable/menadde" android:id="@id/discover" android:title="بحث" />
+    <item android:icon="@drawable/revde" android:id="@id/reviews" android:title="مكتبتي" />
+    <item android:icon="@drawable/downlaodsitem" android:id="@id/downlaods" android:title="تحميلات" />
+    <item android:icon="@drawable/morev" android:id="@id/profi" android:title="المزيد" />
+</menu>

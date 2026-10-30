@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/main_root" android:background="@color/bg_dark" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/toggle_container" android:background="@drawable/bg_toggle_container" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginBottom="30.0dp" android:layout_alignParentBottom="true" android:elevation="8.0dp" android:backgroundTint="#cc202020" android:layout_marginHorizontal="40.0dp">
+        <View android:id="@id/toggle_selector" android:background="@drawable/bg_toggle_container" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_margin="4.0dp" android:backgroundTint="@color/white" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.333" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="3.0">
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/btn_details" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="تفاصيل" android:layout_weight="1.0" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_epe" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="الحلقات" android:layout_weight="1.0" android:fontFamily="@font/jazera" />
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_review" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="مراجعات" android:layout_weight="1.0" android:fontFamily="@font/jazera" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

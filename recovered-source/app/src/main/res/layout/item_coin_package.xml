@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="6.0dp" app:cardBackgroundColor="#161618" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp" app:strokeColor="#1affffff" app:strokeWidth="1.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/coin" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/txt_base_coins" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100" android:fontFamily="@font/jazera" android:layout_marginStart="6.0dp" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffc107" android:id="@id/txt_bonus_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+10" android:fontFamily="@font/jazera" android:layout_marginStart="6.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="#66ffffff" android:id="@id/txt_value_explanation" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="شاهد حوالي 13 حلقة" android:fontFamily="@font/jannat" />
+        <com.google.android.material.button.MaterialButton android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/btn_buy_price" android:layout_width="match_parent" android:layout_height="42.0dp" android:layout_marginTop="10.0dp" android:text="0.99$" android:fontFamily="@font/jazera" android:backgroundTint="#ffc107" app:cornerRadius="5.0dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

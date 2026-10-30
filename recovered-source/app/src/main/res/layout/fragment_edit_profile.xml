@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_layout" android:background="#000000" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/sticky_header" android:background="#dd000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:elevation="8.0dp" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp">
+        <ImageView android:id="@id/btn_close" android:background="?selectableItemBackgroundBorderless" android:padding="6.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_close" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/white" />
+        <de.hdodenhof.circleimageview.CircleImageView android:id="@id/header_small_profimg" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/profile" android:alpha="0.0" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/btn_close" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/header_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تعديل الحساب" android:fontFamily="@font/jazera" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/btn_save_text" android:background="?selectableItemBackground" android:padding="8.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/bookmarkfill" android:fontFamily="@font/jazera" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/brand_red" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_below="@id/sticky_header">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="40.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/iv_cover_photo" android:layout_width="match_parent" android:layout_height="160.0dp" android:src="@drawable/coverdf" android:scaleType="centerCrop" app:layout_constraintTop_toTopOf="parent" />
+                <View android:background="#66000000" android:layout_width="match_parent" android:layout_height="160.0dp" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:id="@id/btn_edit_cover" android:background="@drawable/bg_circle_translucent" android:padding="10.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="16.0dp" android:layout_marginTop="60.0dp" android:src="@drawable/ic_camera" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/white" />
+                <FrameLayout android:id="@id/editimageopenbtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-55.0dp" android:layout_marginStart="24.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_cover_photo">
+                    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/profimg" android:layout_width="110.0dp" android:layout_height="110.0dp" android:src="@drawable/profile" app:civ_border_color="#000000" app:civ_border_width="4.0dp" />
+                    <ImageView android:layout_gravity="end|bottom" android:background="@drawable/bg_circle_dark" android:padding="8.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_camera" app:tint="@color/brand_red" />
+                </FrameLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:orientation="vertical" android:paddingTop="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="20.0dp">
+                <TextView android:text="الاسم الشخصي" style="@style/EditLabelStyle" />
+                <EditText android:id="@id/input_name" android:hint="الاسم" style="@style/EditInputStyle" />
+                <TextView android:id="@id/error_name" style="@style/EditErrorStyle" />
+                <TextView android:layout_marginTop="20.0dp" android:text="اسم المستخدم" style="@style/EditLabelStyle" />
+                <EditText android:id="@id/input_username" android:hint="username" style="@style/EditInputStyle" />
+                <TextView android:id="@id/error_username" style="@style/EditErrorStyle" />
+                <TextView android:layout_marginTop="20.0dp" android:text="النبذة التعريفية (Bio)" style="@style/EditLabelStyle" />
+                <EditText android:gravity="start|top" android:id="@id/input_bio" android:paddingTop="12.0dp" android:hint="تحدث عن نفسك..." android:lines="3" android:inputType="textMultiLine" style="@style/EditInputStyle" />
+                <TextView android:layout_marginTop="20.0dp" android:text="البريد الإلكتروني" style="@style/EditLabelStyle" />
+                <EditText android:enabled="false" android:textColor="#666666" android:id="@id/input_email" android:background="@drawable/bg_input_disabled" style="@style/EditInputStyle" />
+                <View android:background="#222222" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginVertical="30.0dp" />
+                <TextView android:text="كلمة المرور الجديدة" style="@style/EditLabelStyle" />
+                <EditText android:id="@id/input_new_password" android:hint="••••••••" android:inputType="textPassword" style="@style/EditInputStyle" />
+                <TextView android:id="@id/error_password" style="@style/EditErrorStyle" />
+                <TextView android:layout_marginTop="16.0dp" android:text="تأكيد كلمة المرور" style="@style/EditLabelStyle" />
+                <EditText android:id="@id/input_confirm_new_password" android:hint="••••••••" android:inputType="textPassword" style="@style/EditInputStyle" />
+                <TextView android:id="@id/error_password_confirm" style="@style/EditErrorStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <ProgressBar android:id="@id/progress_bar_edit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:indeterminateTint="@color/brand_red" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</RelativeLayout>

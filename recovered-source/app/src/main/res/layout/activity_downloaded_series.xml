@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="#000000" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/gradientHeader" android:background="@drawable/gradient_bg_dynamic" android:layout_width="match_parent" android:layout_height="350.0dp" app:layout_constraintTop_toTopOf="parent" />
+    <View android:background="@drawable/gradient_fade_black" android:layout_width="match_parent" android:layout_height="350.0dp" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/mainContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp">
+            <ImageView android:id="@id/backArrow" android:background="?selectableItemBackgroundBorderless" android:padding="4.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_arrow_left" android:layout_centerVertical="true" android:rotation="180.0" android:layout_alignParentStart="true" app:tint="@color/white" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="start|center" android:id="@id/seriesTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:fontFamily="@font/jazera" android:layout_toStartOf="@id/infoIcon" android:layout_toEndOf="@id/backArrow" android:layout_marginHorizontal="12.0dp" />
+            <ImageView android:id="@id/infoIcon" android:background="?selectableItemBackgroundBorderless" android:padding="4.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/info" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:tint="@color/white" />
+        </RelativeLayout>
+        <com.google.android.material.chip.ChipGroup android:id="@id/seasonChipGroup" android:paddingBottom="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" app:selectionRequired="true" app:singleSelection="true" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/epeandmorerv" android:paddingTop="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

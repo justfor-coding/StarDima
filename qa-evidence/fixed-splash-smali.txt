@@ -1,0 +1,21 @@
+Fixed APK SHA-256: 732a0fc78a1fb15b3d77504165504c5f18b5c07b2e7a59ff2cb531a21df8ebc2
+File: apk-work/mod/smali_classes3/com/stardima/SplashScreen.smali
+Method: protected onCreate(Landroid/os/Bundle;)V
+
+3661:    invoke-static {p0}, Lcom/stardima/SplashScreen$EnvironmentGuardian;->isCompromised(Landroid/content/Context;)Z
+3663:    move-result p1
+3665:    if-eqz p1, :cond_1
+3667:    .line 126
+3668:    invoke-direct {p0}, Lcom/stardima/SplashScreen;->showCompromisedEnvironmentDialog()V
+3670:    return-void
+3672:    .line 130
+3673:    :cond_1
+3674:    invoke-direct {p0}, Lcom/stardima/SplashScreen;->requestNotificationPermission()V
+3676:    .line 132
+3678:    .line 137
+3679:    invoke-direct {p0}, Lcom/stardima/SplashScreen;->hideSystemBars()V
+3681:    .line 138
+3682:    invoke-direct {p0}, Lcom/stardima/SplashScreen;->x()V
+3684:    return-void
+
+The entire dead block, const-string through StartApp SDK/splash calls, is gone. No register receives a String from a boolean, and the normal navigation path (hideSystemBars -> x -> MainActivity) is intact.

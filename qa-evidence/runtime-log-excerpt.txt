@@ -1,0 +1,25 @@
+Sanitized runtime excerpt, Android 15 emulator (API 35, x86_64, TCG, no KVM).
+No credentials, tokens, or personal data are included.
+
+Second fixed-build launch:
+10-31 08:16:18.150 ActivityTaskManager: START u0 {cmp=com.stardima/.SplashScreen}
+10-31 08:17:29.013 ActivityTaskManager: START u0 {cmp=com.stardima/.MainActivity}
+10-31 08:17:29.367 ActivityTaskManager: Displayed com.stardima/.SplashScreen for user 0: +1m11s342ms
+10-31 08:18:21.821 ActivityTaskManager: Displayed com.stardima/.MainActivity for user 0: +50s406ms
+10-31 08:19:40 pid 8874 alive; mCurrentFocus=Window{... com.stardima/com.stardima.MainActivity}; topResumedActivity=com.stardima/.MainActivity
+10-31 08:18:19.680 HomeViewModel: Network request failed
+10-31 08:18:19.680 HomeViewModel: com.stardima.network.UserFriendlyException: تعذر الوصول إلى الخادم، يرجى التحقق من اتصال الإنترنت والمحاولة لاحقاً.
+10-31 08:18:19.680 HomeViewModel: at com.stardima.network.NetworkInterceptor.intercept(NetworkInterceptor.java:28)
+
+No line matching "FATAL EXCEPTION" or "VerifyError" belongs to com.stardima in this launch.
+
+First fixed-build launch:
+10-31 07:58:29.373 ActivityTaskManager: START u0 {cmp=com.stardima/.MainActivity}
+10-31 07:59:13.345 ActivityTaskManager: Displayed com.stardima/.MainActivity for user 0: +45s236ms
+10-31 07:59:14.945 HomeViewModel: com.stardima.network.UserFriendlyException: تعذر الوصول إلى الخادم...
+pid 5071 remained alive until the emulator system_server died at 08:07.
+
+Environment failures (not StarDima exceptions):
+10-31 08:07:34 AndroidRuntime: DeadSystemException: The system died
+10-31 08:07:34 libc: Fatal signal 6 (SIGABRT) in droid.bluetooth
+The emulator was run with -accel off because /dev/kvm is not accessible to this user. SystemUI and Pixel Launcher repeatedly ANR'd under software emulation.
